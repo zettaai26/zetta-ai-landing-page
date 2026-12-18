@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: 'ZETTA-AI — Contrata tu Primer AI Employee',
   description:
-    'ZETTA-AI crea AI Employees autónomos que responden clientes, califican leads, agendan reuniones y automatizan trabajo repetitivo 24/7. Empieza una prueba gratuita de 14 días.',
+    'ZETTA-AI crea AI Employees autónomos que responden clientes, califican leads, agendan reuniones y automatizan trabajo repetitivo 24/7. Pide tu demo gratis.',
   keywords: [
     'AI Employee',
     'automatización con IA',
