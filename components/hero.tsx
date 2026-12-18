@@ -28,7 +28,7 @@ export function Hero() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#25D366] opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-[#25D366]" />
             </span>
-            Oferta de lanzamiento • Prueba gratuita de 14 días
+            Oferta de lanzamiento • Demo gratis para tu negocio
           </span>
 
           <h1 className="mt-7 text-balance text-5xl font-semibold leading-[1.03] tracking-tight sm:text-6xl lg:text-[4.25rem]">

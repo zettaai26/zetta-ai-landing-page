@@ -6,8 +6,8 @@ import { FileText, Settings2, Cable, Rocket } from "lucide-react"
 const STEPS = [
   {
     n: "Paso 1",
-    title: "Solicita tu prueba gratuita",
-    desc: "Regístrate en segundos. Sin tarjeta de crédito, sin compromiso, sin costo de instalación.",
+    title: "Pide tu demo gratis",
+    desc: "Escríbenos por WhatsApp. Te montamos una demo con tu negocio, sin compromiso.",
     Icon: FileText,
   },
   {

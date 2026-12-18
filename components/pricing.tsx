@@ -5,31 +5,31 @@ import { cn } from "@/lib/utils"
 
 const PLANS = [
   {
-    name: "Prueba Gratuita",
-    price: "14 Días",
-    period: "Sin tarjeta de crédito",
-    desc: "Prueba tu AI Employee sin ningún riesgo.",
-    cta: "Empezar Prueba Gratis",
+    name: "Demo Gratis",
+    price: "$0",
+    period: "Sin compromiso",
+    desc: "Te montamos una demo con los datos de tu negocio para que la veas funcionando.",
+    cta: "Pedir mi demo gratis",
     highlight: true,
     large: false,
-    features: ["14 días de acceso completo", "Sin tarjeta de crédito", "Instalación incluida", "Cancela cuando quieras"],
+    features: ["Demo con tu negocio real", "Sin tarjeta de crédito", "Lista en 24-48 horas", "Sin compromiso"],
   },
   {
     name: "Business",
-    price: "$197",
-    period: "al mes",
+    price: "$49",
+    period: "al mes + $150 de instalación",
     prefix: "Desde",
-    desc: "Para equipos en crecimiento que no quieren perder ni un cliente.",
+    desc: "Para negocios que no quieren perder ni un cliente por no contestar a tiempo.",
     cta: "Empezar",
     highlight: false,
     large: true,
     features: [
-      "Conversaciones ilimitadas",
-      "WhatsApp",
-      "Email",
-      "Calendario",
-      "AI Employee",
-      "Soporte prioritario",
+      "Asistente IA en tu WhatsApp 24/7",
+      "Responde precios y preguntas",
+      "Agenda citas y pedidos",
+      "Recordatorios automáticos",
+      "Sin contratos de permanencia",
+      "Soporte por WhatsApp",
     ],
   },
   {
@@ -116,7 +116,9 @@ export function Pricing() {
               </ul>
 
               <a
-                href="#contact"
+                href="https://wa.me/50760353636?text=Hola%2C%20quiero%20un%20asistente%20de%20WhatsApp%20para%20mi%20negocio"
+                target="_blank"
+                rel="noopener noreferrer"
                 className={cn(
                   "mt-9 inline-flex items-center justify-center rounded-full px-6 py-3.5 text-sm font-semibold transition-all duration-300 hover:scale-[1.03]",
                   plan.highlight || plan.large

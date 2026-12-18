@@ -14,14 +14,14 @@ export function FinalCta() {
             Deja de perder clientes.
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-pretty text-lg text-muted-foreground">
-            Empieza hoy tu prueba gratuita de 14 días y pon a trabajar tu primer AI Employee.
+            Pide hoy tu demo gratis y mira tu asistente funcionando con los datos de tu negocio.
           </p>
           <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <a
               href="#pricing"
               className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-7 py-4 text-base font-semibold text-primary-foreground shadow-[0_16px_50px_-12px] shadow-primary/70 transition-transform hover:scale-[1.03] sm:w-auto"
             >
-              Empieza tu prueba gratuita
+              Pide tu demo gratis
               <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-0.5" />
             </a>
             <a

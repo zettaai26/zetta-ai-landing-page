@@ -27,7 +27,7 @@ const FAQS = [
   },
   {
     q: "¿Puedo cancelar cuando quiera?",
-    a: "Claro. La prueba no requiere tarjeta de crédito, y los planes pagos son mes a mes sin contratos de permanencia. Cancela cuando quieras.",
+    a: "Claro. La demo es gratis y sin tarjeta de crédito, y el plan es mes a mes sin contratos de permanencia. Cancela cuando quieras.",
   },
 ]
 
