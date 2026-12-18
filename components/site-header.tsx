@@ -1,7 +1,7 @@
 "use client"
 
 import { useEffect, useState } from "react"
-import { Menu, X, Sparkles } from "lucide-react"
+import { Menu, X } from "lucide-react"
 import { cn } from "@/lib/utils"
 
 const NAV_LINKS = [
@@ -32,9 +32,7 @@ export function SiteHeader() {
     >
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:px-8">
         <a href="#home" className="flex items-center gap-2.5" aria-label="ZETTA-AI home">
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-            <Sparkles className="h-4 w-4" aria-hidden="true" />
-          </span>
+          <img src="/zetta-logo.png" alt="" className="h-9 w-9 object-contain" />
           <span className="text-[15px] font-semibold tracking-tight">
             ZETTA<span className="text-primary">-AI</span>
           </span>

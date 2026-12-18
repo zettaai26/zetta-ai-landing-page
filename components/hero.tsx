@@ -50,11 +50,13 @@ export function Hero() {
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </a>
             <a
-              href="#contact"
+              href="https://wa.me/50760353636?text=Hola%2C%20quiero%20un%20asistente%20de%20WhatsApp%20para%20mi%20negocio"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-border bg-secondary/40 px-7 py-4 text-base font-semibold text-foreground transition-colors hover:bg-secondary sm:w-auto"
             >
               <PlayCircle className="h-4 w-4" />
-              Reserva una Demo en Vivo
+              Escríbenos por WhatsApp
             </a>
           </div>
 

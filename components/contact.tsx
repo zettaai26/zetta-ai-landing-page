@@ -16,8 +16,8 @@ const DETAILS = [
   {
     icon: MessageSquare,
     label: "WhatsApp",
-    value: "+507 6978-3939",
-    href: "https://wa.me/50769783939",
+    value: "+507 6035-3636",
+    href: "https://wa.me/50760353636?text=Hola%2C%20quiero%20un%20asistente%20de%20WhatsApp%20para%20mi%20negocio",
   },
 ]
 

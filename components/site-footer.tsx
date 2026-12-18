@@ -1,4 +1,3 @@
-import { Sparkles } from "lucide-react"
 
 const LINKS = [
   { label: "Inicio", href: "#home" },
@@ -15,16 +14,14 @@ export function SiteFooter() {
         <div className="flex flex-col items-center justify-between gap-8 md:flex-row md:items-start">
           <div className="max-w-sm text-center md:text-left">
             <div className="flex items-center justify-center gap-2.5 md:justify-start">
-              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-                <Sparkles className="h-4 w-4" aria-hidden="true" />
-              </span>
+              <img src="/zetta-logo.png" alt="" className="h-9 w-9 object-contain" />
               <span className="text-[15px] font-semibold tracking-tight">
                 ZETTA<span className="text-primary">-AI</span>
               </span>
             </div>
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-              AI Employees para negocios de logística y comercio. Responden clientes,
-              califican leads y agendan reuniones — 24/7.
+              Asistentes de WhatsApp con IA para clínicas, restaurantes y negocios. Responden clientes,
+              agendan citas y envían recordatorios — 24/7.
             </p>
           </div>
 
