@@ -1,5 +1,7 @@
 import { SiteHeader } from "@/components/site-header"
 import { Hero } from "@/components/hero"
+import { DemoVideo } from "@/components/demo-video"
+import { WhatsAppFloat } from "@/components/whatsapp-float"
 import { PainPoints } from "@/components/pain-points"
 import { AiEmployee } from "@/components/ai-employee"
 import { SocialProof } from "@/components/social-proof"
@@ -19,6 +21,7 @@ export default function Page() {
       <SiteHeader />
       <main>
         <Hero />
+        <DemoVideo />
         <PainPoints />
         <AiEmployee />
         <SocialProof />
@@ -32,6 +35,7 @@ export default function Page() {
         <Contact />
       </main>
       <SiteFooter />
+      <WhatsAppFloat />
     </div>
   )
 }
